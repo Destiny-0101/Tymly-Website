@@ -1,1006 +1,553 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tymly — Your helpful Chronoguide</title>
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Vercel Web Analytics -->
-    <script>
-      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-    </script>
-    <script defer src="/_vercel/insights/script.js"></script>
+
+    <title>Tymly | Technology for Better Live Events</title>
+    <meta name="description" content="Tymly builds practical event technology to help speakers, organisers and event teams plan, coordinate and deliver better live experiences.">
+    <meta name="theme-color" content="#0B1428">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/home.css">
 </head>
 
 <body>
 
-<!-- TYMly NAVBAR -->
-<header class="tymly-navbar">
-  <nav class="tymly-navbar__container" aria-label="Main navigation">
+<header class="site-header">
+    <nav class="navbar container">
 
-    <!-- Logo -->
-    <a class="tymly-navbar__logo" href="#home" aria-label="Tymly home">
-      <img 
-        class="tymly-navbar__logo-image"
-        src="assets/TY-04.png"
-        alt="Tymly">
-    </a>
+        <a href="index.html" class="brand" aria-label="Tymly homepage">
+            <img src="assets/TY-04.png" alt="Tymly">
+        </a>
 
-    <!-- Mobile menu button -->
-    <button
-      class="tymly-navbar__toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="tymly-navbar-menu"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <!-- Navigation links -->
-    <div class="tymly-navbar__menu" id="tymly-navbar-menu">
+        <div class="nav-menu" id="nav-menu">
+            <a href="index.html#home" class="active">Home</a>
+            <a href="products.html">Products</a>
+            <a href="#solutions">Solutions</a>
+            <a href="#research">Research</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
 
-      <div class="tymly-navbar__links">
-        <a class="tymly-navbar__link" href="#home">Home</a>
-        <a class="tymly-navbar__link" href="#problem">The Problem</a>
-        <a class="tymly-navbar__link" href="#research">Research</a>
-        <a class="tymly-navbar__link" href="#product">Product</a>
-        <a class="tymly-navbar__link" href="#about">About</a>
-        <a class="tymly-navbar__link" href="#vision">Our Vision</a>
-      </div>
+        <a href="#contact" class="nav-cta">Get in touch</a>
 
-      <a class="tymly-navbar__cta" href="#product">
-        Explore Tymly
-        <span aria-hidden="true">→</span>
-      </a>
-
-    </div>
-  </nav>
+    </nav>
 </header>
 
-    <!-- =========================
-         MAIN CONTENT
-    ========================== -->
-    
-  <main>
 
-<!-- TYMLY HERO SECTION -->
-<section class="tymly-hero" id="home">
-  <div class="tymly-hero__container">
-
-    <!-- Left side: Main message -->
-    <div class="tymly-hero__content">
-
-      <span class="tymly-hero__eyebrow">
-        TIME MANAGEMENT FOR LIVE EVENTS
-      </span>
-
-      <h1 class="tymly-hero__title">
-        Every moment matters.
-        <span>Make every second count.</span>
-      </h1>
-
-      <p class="tymly-hero__description">
-        Tymly is building practical tools to help speakers
-        and event teams manage time, coordinate better,
-        and keep live events moving smoothly.
-      </p>
-
-      <!-- Main actions -->
-      <div class="tymly-hero__actions">
-        <a href="#product" class="tymly-hero__button">
-          Explore Tymly
-          <span aria-hidden="true">→</span>
-        </a>
-
-        <a href="#vision" class="tymly-hero__secondary-link">
-          Discover our vision
-        </a>
-      </div>
-
-      <!-- Small supporting statement -->
-      <p class="tymly-hero__note">
-        <span class="tymly-hero__status-dot"></span>
-        Built around the real demands of live events.
-      </p>
-
-    </div>
-
-    <!-- Right side: Timer preview -->
-    <div class="tymly-hero__visual">
-
-      <div class="tymly-hero__glow"></div>
-
-      <div
-        class="tymly-hero__timer-card"
-        role="img"
-        aria-label="Illustrative preview of a Tymly event timer showing 30 minutes remaining"
-      >
-
-        <div class="tymly-hero__timer-header">
-          <div class="tymly-hero__brand">
-            <img 
-              class="tymly-navbar__logo-image"
-              src="assets/TY-04.png"
-              alt="Tymly">
-          </div>
-
-          <span class="tymly-hero__preview-label">
-            TIMER PREVIEW
-          </span>
-        </div>
-
-        <div class="tymly-hero__timer-body">
-          <p class="tymly-hero__timer-caption">
-            TIME REMAINING
-          </p>
-
-          <div class="tymly-hero__time">
-            30<span>:00</span>
-          </div>
-
-          <div class="tymly-hero__progress-track">
-            <div class="tymly-hero__progress-fill"></div>
-          </div>
-
-          <div class="tymly-hero__timer-footer">
-            <span>Session timer</span>
-            <span>30-minute example</span>
-          </div>
-        </div>
-
-        <div class="tymly-hero__timer-bottom">
-          <span class="tymly-hero__timer-indicator"></span>
-          <span>Illustrative interface</span>
-        </div>
-
-      </div>
-
-      <!-- Floating detail -->
-      <div class="tymly-hero__floating-card">
-        <span class="tymly-hero__floating-icon">◷</span>
-
-        <div>
-          <strong>Stay on time</strong>
-          <p>Keep every moment in view.</p>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
- 
-<!-- Section 2: The Problem -->
-<section class="tymly-problem" id="problem">
-  <div class="tymly-problem__container">
-
-    <div class="tymly-problem__intro">
-      <span class="tymly-problem__eyebrow">
-        THE CHALLENGE
-      </span>
-
-      <h2>
-        Great events need more than
-        <span>good planning.</span>
-      </h2>
-
-      <p>
-        Behind every successful live event is a team working
-        to keep everything on track. But when timing,
-        communication, and transitions fall out of sync,
-        the whole programme can feel the pressure.
-      </p>
-    </div>
-
-    <div class="tymly-problem__grid">
-
-      <!-- Problem 1 -->
-      <article class="tymly-problem__card">
-        <div class="tymly-problem__icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7"
-               stroke-linecap="round" stroke-linejoin="round"
-               aria-hidden="true">
-            <circle cx="12" cy="12" r="9"/>
-            <path d="M12 7v5l3 2"/>
-          </svg>
-        </div>
-
-        <h3>When time slips away</h3>
-
-        <p>
-          Speakers run over their allocated time, sessions
-          stretch longer than planned, and the rest of the
-          programme gets pushed behind schedule.
-        </p>
-      </article>
-
-      <!-- Problem 2 -->
-      <article class="tymly-problem__card">
-        <div class="tymly-problem__icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7"
-               stroke-linecap="round" stroke-linejoin="round"
-               aria-hidden="true">
-            <path d="M8 10h8"/>
-            <path d="M8 14h5"/>
-            <path d="M20 11.5a7.5 7.5 0 0 1-11.4 6.4L4 19l1.1-4A7.5 7.5 0 1 1 20 11.5Z"/>
-          </svg>
-        </div>
-
-        <h3>When teams lose sync</h3>
-
-        <p>
-          Speakers, organizers, and media teams need to stay
-          aligned. Without clear coordination, important
-          updates can be missed when they matter most.
-        </p>
-      </article>
-
-      <!-- Problem 3 -->
-      <article class="tymly-problem__card">
-        <div class="tymly-problem__icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7"
-               stroke-linecap="round" stroke-linejoin="round"
-               aria-hidden="true">
-            <rect x="3" y="5" width="18" height="16" rx="2"/>
-            <path d="M16 3v4M8 3v4M3 10h18"/>
-            <path d="m9 15 2 2 4-4"/>
-          </svg>
-        </div>
-
-        <h3>When transitions get messy</h3>
-
-        <p>
-          Unexpected delays and programme changes can make
-          it harder to move smoothly from one speaker,
-          session, or activity to the next.
-        </p>
-      </article>
-
-    </div>
-
-    <div class="tymly-problem__closing">
-      <p>
-        <strong>The goal isn't just to run an event.</strong>
-        It's to help everyone involved stay on the same page.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- TYMLY RESEARCH SECTION -->
-<section class="tymly-research" id="research">
-  <div class="tymly-research__container">
-
-    <div class="tymly-research__intro">
-      <span class="tymly-research__eyebrow">
-        HELP SHAPE TYMLY
-      </span>
-
-      <h2>
-        Better solutions begin with
-        <span>understanding the problem.</span>
-      </h2>
-
-      <p>
-        We're learning how churches and event teams manage time,
-        coordinate with speakers, and handle unexpected delays.
-        Share your experience to help us understand what works,
-        what doesn't, and what needs to change.
-      </p>
-    </div>
-
-    <div class="tymly-research__grid">
-
-      <!-- CHURCH MEDIA TEAMS -->
-      <article class="tymly-research__card">
-        <div class="tymly-research__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7"
-               stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 21h18"/>
-            <path d="M5 21V8l7-5 7 5v13"/>
-            <path d="M9 21v-6h6v6"/>
-            <path d="M12 8v4M10 10h4"/>
-          </svg>
-        </div>
-
-        <h3>Church Media Teams</h3>
-
-        <p>
-          How does your church manage service timing?
-          Tell us about your current workflow, challenges,
-          equipment, and what you'd like to see in a better solution.
-        </p>
-
-        <a
-          class="tymly-research__button"
-          href="https://forms.gle/JxzrQ7cs7vhCW8TNA"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Take the Survey
-          <span aria-hidden="true">→</span>
-        </a>
-
-        <span class="tymly-research__duration">
-          Takes approximately 3–4 minutes
-        </span>
-      </article>
-
-      <!-- EVENT ORGANIZERS -->
-      <article class="tymly-research__card tymly-research__card--upcoming">
-        <div class="tymly-research__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7"
-               stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="5" width="18" height="16" rx="2"/>
-            <path d="M16 3v4M8 3v4M3 10h18"/>
-            <path d="m9 15 2 2 4-4"/>
-          </svg>
-        </div>
-
-<h3>Event Organizers</h3>
-
-<p>
-  Help us understand how conferences, seminars, workshops, and other live
-  events manage time, coordinate speakers, and keep programmes on schedule.
-</p>
-
-<a
-  class="tymly-research__button"
-  href="https://forms.gle/bSX6g6XnxS5EUZTNA"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Take the Survey
-  <span aria-hidden="true">→</span>
-</a>
-
-<span class="tymly-research__duration">
-          Takes approximately 3–4 minutes
-        </span>
-      </article>
-
-    </div>
-
-    <p class="tymly-research__note">
-      Your feedback will help inform Tymly's development
-      and our understanding of real-world event needs.
-    </p>
-
-  </div>
-</section>
-
-<!-- TYMly PRODUCT SECTION -->
-<section class="tymly-product" id="product">
-  <div class="tymly-product__container">
-
-    <!-- Section introduction -->
-    <div class="tymly-product__intro">
-      <span class="tymly-product__eyebrow">
-        WHAT WE'RE BUILDING
-      </span>
-
-      <h2 class="tymly-product__title">
-        Meet the timer built for
-        <span>moments that matter.</span>
-      </h2>
-
-      <p class="tymly-product__description">
-        We're starting with a dedicated desktop timer to help
-        speakers and event teams stay aware of time during
-        sermons, presentations, conferences, and other live events.
-      </p>
-    </div>
-
-    <!-- Product showcase -->
-    <div class="tymly-product__showcase">
-
-      <!-- Visual timer preview -->
-      <div class="tymly-product__preview">
-
-        <div class="tymly-product__window">
-
-          <div class="tymly-product__window-header">
-            <div class="tymly-product__window-dots">
-              <span></span>
-              <span></span>
-              <span></span>
+<main>
+
+    <!-- HERO -->
+    <section class="home-hero" id="home">
+        <div class="container hero-grid">
+
+            <div class="hero-copy">
+                <span class="section-eyebrow">EVENT TECHNOLOGY, REIMAGINED</span>
+
+                <h1>
+                    The technology behind
+                    <span>better live events.</span>
+                </h1>
+
+                <p>
+                    From planning to execution, Tymly builds practical
+                    technology that helps people coordinate time,
+                    manage engagements and create more organised
+                    live experiences.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="products.html" class="btn btn-primary">
+                        Explore our products
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        Discover Tymly
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    Built for the people behind every event.
+                </div>
             </div>
 
-            <span class="tymly-product__window-label">
-              TYMLY TIMER — PREVIEW
-            </span>
-          </div>
+            <div class="hero-visual">
+                <div class="hero-product-card">
+                    <div class="hero-card-top">
+                        <span class="hero-card-label">TYMLY CHRONOGUIDE</span>
+                        <span class="hero-live"><span></span> READY</span>
+                    </div>
 
-          <div class="tymly-product__screen">
+                    <div class="hero-clock">30:00</div>
+                    <p>SESSION COUNTDOWN</p>
 
-            <div class="tymly-product__screen-brand">
-              <img 
-              class="tymly-navbar__logo-image"
-              src="assets/TY-04.png"
-              alt="Tymly">
+                    <div class="hero-progress">
+                        <span></span>
+                    </div>
+
+                    <div class="hero-card-bottom">
+                        <span>SESSION MANAGEMENT</span>
+                        <span>01 / 04</span>
+                    </div>
+                </div>
+
+                <div class="hero-floating-note">
+                    <span class="floating-note-icon">✓</span>
+                    <div>
+                        <strong>Stay coordinated</strong>
+                        <small>Make every moment count.</small>
+                    </div>
+                </div>
             </div>
 
-            <p class="tymly-product__screen-caption">
-              SESSION COUNTDOWN
-            </p>
-
-            <div class="tymly-product__countdown">
-              30:00
-            </div>
-
-            <p class="tymly-product__screen-note">
-              Example session duration
-            </p>
-
-            <div class="tymly-product__presets">
-              <span>30 MIN</span>
-              <span>45 MIN</span>
-              <span>60 MIN</span>
-              <span>90 MIN</span>
-            </div>
-
-            <div class="tymly-product__demo-controls">
-              <span class="tymly-product__demo-button">
-                ▶ &nbsp; Start
-              </span>
-
-              <span class="tymly-product__demo-button">
-                ↺ &nbsp; Reset
-              </span>
-            </div>
-
-            <p class="tymly-product__disclaimer">
-              Illustrative preview — controls are not interactive.
-            </p>
-
-          </div>
         </div>
 
-        <div class="tymly-product__preview-tag">
-          <span></span>
-          A focused tool for live events
+        <div class="container hero-bottom">
+            <span>PLANNING</span>
+            <span>COORDINATION</span>
+            <span>TIME MANAGEMENT</span>
+            <span>LIVE EXECUTION</span>
         </div>
+    </section>
 
-      </div>
 
-      <!-- Product information -->
-      <div class="tymly-product__details">
-
-        <span class="tymly-product__detail-label">
-          THE FIRST STEP
-        </span>
-
-        <h3 class="tymly-product__detail-title">
-          Simple timing. Better awareness.
-        </h3>
-
-        <p class="tymly-product__detail-description">
-          When a session has an allocated duration, everyone
-          involved benefits from having a clear view of time.
-          Tymly's starting point is a dedicated timer for that job.
-        </p>
-
-        <div class="tymly-product__features">
-
-          <div class="tymly-product__feature">
-            <span class="tymly-product__feature-icon">◷</span>
+    <!-- INTRODUCTION -->
+    <section class="home-intro section-padding">
+        <div class="container intro-grid">
 
             <div>
-              <h4>Keep time in view</h4>
-              <p>
-                Give the person managing the timer a clear
-                countdown during a session.
-              </p>
+                <span class="section-eyebrow">WHY TYMLY EXISTS</span>
+                <h2>
+                    Great events don't happen by accident.
+                </h2>
             </div>
-          </div>
 
-          <div class="tymly-product__feature">
-            <span class="tymly-product__feature-icon">◴</span>
+            <div class="intro-copy">
+                <p>
+                    Behind every successful event is a series of
+                    decisions, moving parts, people and moments
+                    that need to come together.
+                </p>
+
+                <p>
+                    Yet coordinating these elements can be unnecessarily
+                    complicated. We believe technology should make the
+                    process simpler, more visible and easier to manage.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- THE PROBLEM -->
+    <section class="home-problem section-padding">
+        <div class="container">
+
+            <div class="problem-heading">
+                <span class="section-eyebrow">THE CHALLENGE</span>
+                <h2>
+                    Too many moving parts.
+                    Not enough coordination.
+                </h2>
+                <p>
+                    Event teams often rely on disconnected tools,
+                    manual processes and last-minute communication
+                    to keep everything running.
+                </p>
+            </div>
+
+            <div class="problem-grid">
+
+                <article class="problem-card">
+                    <span>01</span>
+                    <h3>Disjointed planning</h3>
+                    <p>
+                        Important information can be scattered across
+                        conversations, documents and different tools.
+                    </p>
+                </article>
+
+                <article class="problem-card">
+                    <span>02</span>
+                    <h3>Time mismanagement</h3>
+                    <p>
+                        Sessions run over, transitions become rushed
+                        and schedules become difficult to maintain.
+                    </p>
+                </article>
+
+                <article class="problem-card">
+                    <span>03</span>
+                    <h3>Coordination gaps</h3>
+                    <p>
+                        Speakers, organisers and support teams need
+                        better ways to stay aligned.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="home-products section-padding" id="products">
+        <div class="container">
+
+            <div class="section-heading-row">
+                <div>
+                    <span class="section-eyebrow">THE TYMLY ECOSYSTEM</span>
+                    <h2>Practical tools. Better experiences.</h2>
+                </div>
+
+                <a href="products.html" class="text-link">
+                    Explore all products →
+                </a>
+            </div>
+
+            <div class="home-featured-product">
+
+                <div class="home-product-copy">
+                    <span class="product-label">01 / FIRST RELEASE</span>
+                    <h3>Tymly Desktop Timer</h3>
+
+                    <p>
+                        A lightweight countdown application designed
+                        to help speakers and event teams manage time
+                        during live engagements.
+                    </p>
+
+                    <ul class="product-benefits">
+                        <li>Floating countdown display</li>
+                        <li>Flexible session presets</li>
+                        <li>Offline functionality</li>
+                    </ul>
+
+                    <a href="products.html#desktop-timer" class="btn btn-primary">
+                        Discover the Desktop Timer
+                    </a>
+                </div>
+
+                <div class="home-product-visual">
+                    <div class="home-timer-window">
+                        <div class="timer-window-header">
+                            <span>TYMLY TIMER</span>
+                            <span>● ● ●</span>
+                        </div>
+
+                        <div class="timer-window-body">
+                            <span>YOUR HELPFUL CHRONOGUIDE</span>
+                            <strong>30:00</strong>
+                            <small>SESSION COUNTDOWN</small>
+
+                            <div class="timer-window-button">
+                                START TIMER
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="future-product-note">
+                <div>
+                    <span class="section-eyebrow">BEYOND THE FIRST RELEASE</span>
+                    <h3>A broader event-tech ecosystem.</h3>
+                    <p>
+                        We're exploring more ways to simplify event
+                        planning, coordination and execution.
+                    </p>
+                </div>
+
+                <a href="products.html" class="text-link">
+                    See what we're building →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SOLUTIONS -->
+    <section class="home-solutions section-padding" id="solutions">
+        <div class="container">
+
+            <div class="section-heading-row">
+                <div>
+                    <span class="section-eyebrow">WHO WE SERVE</span>
+                    <h2>Technology for the people behind events.</h2>
+                </div>
+            </div>
+
+            <div class="solutions-grid">
+
+                <article class="solution-card">
+                    <span class="solution-number">01</span>
+                    <h3>Churches and ministries</h3>
+                    <p>
+                        Support media teams, pastors and programme
+                        coordinators with tools for more organised
+                        services and gatherings.
+                    </p>
+                </article>
+
+                <article class="solution-card">
+                    <span class="solution-number">02</span>
+                    <h3>Event organisers</h3>
+                    <p>
+                        Help organisers manage schedules, coordinate
+                        sessions and keep event activities aligned.
+                    </p>
+                </article>
+
+                <article class="solution-card">
+                    <span class="solution-number">03</span>
+                    <h3>Speakers and presenters</h3>
+                    <p>
+                        Give speakers practical tools to manage
+                        their time and deliver more focused sessions.
+                    </p>
+                </article>
+
+                <article class="solution-card">
+                    <span class="solution-number">04</span>
+                    <h3>Event teams</h3>
+                    <p>
+                        Make it easier for the people working behind
+                        the scenes to stay organised and coordinated.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- APPROACH -->
+    <section class="home-approach section-padding" id="approach">
+        <div class="container approach-grid">
 
             <div>
-              <h4>Work with session durations</h4>
-              <p>
-                Present a starting point for common speaking
-                and presentation time slots.
-              </p>
+                <span class="section-eyebrow">OUR APPROACH</span>
+                <h2>Technology should simplify the work, not complicate it.</h2>
             </div>
-          </div>
 
-          <div class="tymly-product__feature">
-            <span class="tymly-product__feature-icon">✓</span>
+            <div class="approach-copy">
+                <p>
+                    We focus on practical problems and build tools
+                    around the real experiences of the people who
+                    organise, manage and participate in events.
+                </p>
+
+                <p>
+                    Our approach is deliberate: understand the problem,
+                    build useful solutions, learn from real users
+                    and improve continuously.
+                </p>
+
+                <a href="#research" class="text-link text-link-light">
+                    Help shape what we build →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- RESEARCH -->
+    <section class="home-research section-padding" id="research">
+        <div class="container">
+
+            <div class="research-intro">
+                <span class="section-eyebrow">BUILT WITH USERS</span>
+                <h2>Help us understand the work behind every event.</h2>
+                <p>
+                    We're speaking with the people who make events
+                    happen. Your experiences will help us identify
+                    real challenges and build more useful solutions.
+                </p>
+            </div>
+
+            <div class="research-grid">
+
+                <article class="research-card">
+                    <span class="research-tag">FOR CHURCH MEDIA TEAMS</span>
+                    <h3>Tell us about your service workflow.</h3>
+                    <p>
+                        Share how your team plans, coordinates and
+                        manages church services and programmes.
+                    </p>
+
+                    <a href="https://forms.gle/JxzrQ7cs7vhCW8TNA"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+                        Participate in the survey ↗
+                    </a>
+                </article>
+
+                <article class="research-card">
+                    <span class="research-tag">FOR EVENT ORGANISERS</span>
+                    <h3>Share your event management experience.</h3>
+                    <p>
+                        Tell us about the challenges involved in
+                        planning and coordinating events.
+                    </p>
+
+                    <a href="https://forms.gle/bSX6g6XnxS5EUZTNA"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+                        Participate in the survey ↗
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="home-about section-padding" id="about">
+        <div class="container about-grid">
 
             <div>
-              <h4>Support smoother events</h4>
-              <p>
-                Help event teams stay mindful of the schedule
-                as a programme unfolds.
-              </p>
+                <span class="section-eyebrow">ABOUT TYMLY</span>
+                <h2>We're building for the moments that bring people together.</h2>
             </div>
-          </div>
+
+            <div class="about-copy">
+                <p>
+                    Tymly is an event-tech initiative focused on
+                    developing practical digital tools for better
+                    event planning, coordination and execution.
+                </p>
+
+                <p>
+                    We believe the right technology can help people
+                    work better together, reduce avoidable friction
+                    and create more meaningful live experiences.
+                </p>
+
+                <a href="about.html" class="text-link">
+                    Learn more about Tymly →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- VISION -->
+    <section class="home-vision section-padding" id="vision">
+        <div class="container">
+            <span class="section-eyebrow">THE BIGGER PICTURE</span>
+
+            <h2>
+                Better organised events.
+                More meaningful experiences.
+            </h2>
+
+            <p>
+                We're working towards a future where the people
+                behind every event have the tools they need to
+                bring everything together.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="home-contact section-padding" id="contact">
+        <div class="container contact-grid">
+
+            <div>
+                <span class="section-eyebrow">LET'S CONNECT</span>
+                <h2>Have an idea, question or opportunity?</h2>
+                <p>
+                    We'd love to hear from event organisers,
+                    potential users, collaborators and partners.
+                </p>
+            </div>
+
+            <div class="contact-action">
+                <a href="mailto:tymlyhub@gmail.com" class="btn btn-primary">
+                    Contact Tymly
+                </a>
+
+                <a href="https://instagram.com/Tymly.app"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="text-link">
+                    Find us on Instagram ↗
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <img src="assets/TY-04.png" alt="Tymly">
+                </a>
+
+                <p>
+                    Your helpful Chronoguide.
+                    Technology for better live events.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="#solutions">Solutions</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Connect</h3>
+                <a href="#research">Research</a>
+                <a href="#contact">Contact</a>
+                <a href="mailto:tymlyhub@gmail.com">Email us</a>
+            </div>
 
         </div>
 
-        <a class="tymly-product__link" href="#vision">
-          Discover where Tymly is headed
-          <span aria-hidden="true">→</span>
-        </a>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-
-<!-- HOW TYMLY WORKS SECTION -->
-<section class="tymly-how" id="how-it-works">
-  <div class="tymly-how__container">
-
-    <div class="tymly-how__intro">
-      <span class="tymly-how__eyebrow">HOW IT WORKS</span>
-
-      <h2>A simpler way to stay aware of time.</h2>
-
-      <p>
-        Every event runs on a schedule. Tymly's timer is designed
-        to help speakers and event teams keep track of time as
-        each session unfolds.
-      </p>
-    </div>
-
-    <div class="tymly-how__steps">
-
-      <!-- STEP 1 -->
-      <article class="tymly-how__card">
-        <div class="tymly-how__number">01</div>
-
-        <div class="tymly-how__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="9"
-              stroke="currentColor" stroke-width="1.8"/>
-            <path d="M12 7v5l3 2"
-              stroke="currentColor" stroke-width="1.8"
-              stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+        <div class="footer-bottom">
+            <span>© <span id="current-year"></span> Tymly. All rights reserved.</span>
+            <span>Your helpful Chronoguide.</span>
         </div>
 
-        <h3>Choose the session duration</h3>
-
-        <p>
-          Set the time allocated to the session so you have
-          a clear target to work toward.
-        </p>
-      </article>
-
-      <!-- STEP 2 -->
-      <article class="tymly-how__card">
-        <div class="tymly-how__number">02</div>
-
-        <div class="tymly-how__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="9"
-              stroke="currentColor" stroke-width="1.8"/>
-            <path d="m10 8 6 4-6 4V8Z"
-              fill="currentColor"/>
-          </svg>
-        </div>
-
-        <h3>Start the countdown</h3>
-
-        <p>
-          Begin the timer when the session starts and keep
-          the allocated time in view.
-        </p>
-      </article>
-
-      <!-- STEP 3 -->
-      <article class="tymly-how__card">
-        <div class="tymly-how__number">03</div>
-
-        <div class="tymly-how__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <path d="M4 18V6m0 12h16"
-              stroke="currentColor" stroke-width="1.8"
-              stroke-linecap="round"/>
-            <path d="m7 14 4-4 3 2 5-6"
-              stroke="currentColor" stroke-width="1.8"
-              stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-
-        <h3>Keep the programme on track</h3>
-
-        <p>
-          Use the remaining time as a reference to help
-          manage the session and stay mindful of the schedule.
-        </p>
-      </article>
-
     </div>
-
-    <div class="tymly-how__note">
-      <p>
-        <strong>Small tool. Important role.</strong>
-        Better time awareness can help everyone involved
-        approach each session with greater clarity.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ABOUT TYMLY SECTION -->
-<section class="tymly-about" id="about">
-  <div class="tymly-about__container">
-
-    <div class="tymly-about__visual">
-      <div class="tymly-about__visual-card">
-        <span class="tymly-about__visual-label">
-          THE IDEA BEHIND TYMLY
-        </span>
-
-        <div class="tymly-about__clock" aria-hidden="true">
-          <svg viewBox="0 0 120 120" fill="none">
-            <circle cx="60" cy="60" r="47"
-              stroke="currentColor" stroke-width="3"/>
-            <circle cx="60" cy="60" r="37"
-              stroke="currentColor" stroke-width="1"
-              stroke-dasharray="3 6" opacity="0.45"/>
-            <path d="M60 34v27l19 12"
-              stroke="currentColor" stroke-width="4"
-              stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="60" cy="61" r="4"
-              fill="currentColor"/>
-            <path d="M48 8h24"
-              stroke="currentColor" stroke-width="4"
-              stroke-linecap="round"/>
-          </svg>
-        </div>
-
-        <h3>Every moment matters.</h3>
-
-        <p>
-          Practical tools for the people who make events happen.
-        </p>
-
-        <div class="tymly-about__visual-line"></div>
-
-        <span class="tymly-about__tagline">
-          Your Helpful Chronoguide.
-        </span>
-      </div>
-    </div>
-
-    <div class="tymly-about__content">
-      <span class="tymly-about__eyebrow">ABOUT TYMLY</span>
-
-      <h2>
-        Built around a simple idea:
-        <span>time matters.</span>
-      </h2>
-
-      <p>
-        Live events bring people together around a shared purpose.
-        But behind every service, conference, seminar, or presentation
-        are people working to keep everything moving smoothly.
-      </p>
-
-      <p>
-        When time slips away, schedules can become difficult to manage
-        and the people coordinating an event face extra pressure.
-        Tymly is being developed to help address that challenge,
-        starting with a dedicated desktop timer.
-      </p>
-
-      <p>
-        The bigger ambition is to explore practical digital tools
-        that can help event teams manage time and coordinate more
-        effectively as the product evolves.
-      </p>
-
-      <div class="tymly-about__principles">
-        <div class="tymly-about__principle">
-          <span class="tymly-about__check" aria-hidden="true">✓</span>
-          <span>Start with real problems.</span>
-        </div>
-
-        <div class="tymly-about__principle">
-          <span class="tymly-about__check" aria-hidden="true">✓</span>
-          <span>Build useful solutions step by step.</span>
-        </div>
-
-        <div class="tymly-about__principle">
-          <span class="tymly-about__check" aria-hidden="true">✓</span>
-          <span>Keep learning from the people we serve.</span>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- TYMLY VISION SECTION -->
-<section class="tymly-vision" id="vision">
-  <div class="tymly-vision__container">
-
-    <div class="tymly-vision__content">
-      <span class="tymly-vision__eyebrow">
-        THE VISION BEHIND TYMLY
-      </span>
-
-      <h2>
-        More than keeping time.
-        <span>Helping events work better.</span>
-      </h2>
-
-      <p class="tymly-vision__description">
-        Every successful event depends on people, timing, and
-        coordination. Tymly is starting with a dedicated desktop
-        timer and working toward a broader vision: practical tools
-        that help event teams manage time and work together more
-        effectively.
-      </p>
-
-      <p class="tymly-vision__note">
-        We're building step by step, starting with a real problem
-        and learning what event teams need next.
-      </p>
-    </div>
-
-    <div class="tymly-vision__cards">
-
-      <!-- VISION PILLAR 1 -->
-      <article class="tymly-vision__card">
-        <div class="tymly-vision__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="9"
-              stroke="currentColor" stroke-width="1.8"/>
-            <path d="M12 7v5l3 2"
-              stroke="currentColor" stroke-width="1.8"
-              stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-
-        <h3>Better time management</h3>
-
-        <p>
-          Help speakers and event teams stay aware of the time
-          available for each session.
-        </p>
-
-        <span class="tymly-vision__status">
-          Where we're starting
-        </span>
-      </article>
-
-      <!-- VISION PILLAR 2 -->
-      <article class="tymly-vision__card">
-        <div class="tymly-vision__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <circle cx="9" cy="8" r="3"
-              stroke="currentColor" stroke-width="1.8"/>
-            <path d="M3.5 19v-1.5A4.5 4.5 0 0 1 8 13h2"
-              stroke="currentColor" stroke-width="1.8"
-              stroke-linecap="round"/>
-            <circle cx="17" cy="9" r="2.5"
-              stroke="currentColor" stroke-width="1.8"/>
-            <path d="M15 14h1a4 4 0 0 1 4 4v1"
-              stroke="currentColor" stroke-width="1.8"
-              stroke-linecap="round"/>
-          </svg>
-        </div>
-
-        <h3>Stronger coordination</h3>
-
-        <p>
-          Work toward making it easier for the people involved
-          in an event to stay aligned.
-        </p>
-
-        <span class="tymly-vision__status">
-          Part of the vision
-        </span>
-      </article>
-
-      <!-- VISION PILLAR 3 -->
-      <article class="tymly-vision__card">
-        <div class="tymly-vision__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none">
-            <rect x="3" y="4" width="18" height="13" rx="2"
-              stroke="currentColor" stroke-width="1.8"/>
-            <path d="M8 21h8m-4-4v4M7 9h4m-4 4h7"
-              stroke="currentColor" stroke-width="1.8"
-              stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-
-        <h3>A more connected experience</h3>
-
-        <p>
-          Explore how practical digital tools could support
-          the wider needs of live events over time.
-        </p>
-
-        <span class="tymly-vision__status">
-          Long-term ambition
-        </span>
-      </article>
-
-    </div>
-
-    <div class="tymly-vision__footer">
-      <p>
-        <strong>Our approach:</strong>
-        Build what is useful today. Learn what is needed tomorrow.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- DOWNLOAD / EARLY ACCESS SECTION -->
-<section class="tymly-download" id="download">
-  <div class="tymly-download__container">
-
-    <span class="tymly-download__eyebrow">
-      TAKE THE NEXT STEP
-    </span>
-
-    <h2>
-      Make every moment count.
-    </h2>
-
-    <p class="tymly-download__description">
-      Tymly is starting with a dedicated desktop timer for
-      live events. Explore the project, follow its progress,
-      and help shape what comes next.
-    </p>
-
-    <div class="tymly-download__actions">
-      <!-- Replace the # with your actual GitHub release URL -->
-      <a
-        class="tymly-download__button tymly-download__button--primary"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Explore the project
-        <span aria-hidden="true">↗</span>
-      </a>
-
-      <a
-        class="tymly-download__button tymly-download__button--secondary"
-        href="mailto:tymlyhub@gmail.com.com?subject=Tymly%20Early%20Access"
-      >
-        Get in touch
-      </a>
-    </div>
-
-    <p class="tymly-download__note">
-      The desktop timer is a separate application.
-      It is not yet integrated into this website.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- TYMLY FOOTER -->
-<footer class="tymly-footer">
-  <div class="tymly-footer__container">
-
-    <div class="tymly-footer__main">
-
-      <!-- BRAND -->
-      <div class="tymly-footer__brand">
-        <a href="#home" class="tymly-footer__logo">
-          <img
-            src="assets/TY-04.png"
-            alt="Tymly"
-            class="tymly-footer__logo-image"
-          />
-        </a>
-
-        <p class="tymly-footer__tagline">
-          Your Helpful Chronoguide.
-        </p>
-
-        <p class="tymly-footer__description">
-          Practical tools for better time management and smoother
-          live events. We're starting with a dedicated desktop timer
-          and building toward a broader vision.
-        </p>
-      </div>
-
-      <!-- EXPLORE -->
-      <div class="tymly-footer__column">
-        <h3>Explore</h3>
-
-        <a href="#home">Home</a>
-        <a href="#problem">The Challenge</a>
-        <a href="#product">The Timer</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#about">About Tymly</a>
-        <a href="#vision">Our Vision</a>
-      </div>
-
-      <!-- CONNECT -->
-      <div class="tymly-footer__column">
-        <h3>Connect</h3>
-
-        <a href="#download">Get Tymly</a>
-
-        <!-- Replace with your actual email address -->
-        <a href="mailto:tymlyhub@gmail.com">
-          Email Us
-        </a>
-
-        <!-- Replace these placeholder URLs with your real profiles -->
-        <a
-          href="instagram.com/tymly.app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-
-        <a
-          href="x.com/tymly_app"
-          target="x.com/tymly_app"
-          rel="noopener noreferrer"
-        >
-          X
-        </a>
-      </div>
-
-      <!-- POLICIES -->
-      <div class="tymly-footer__column">
-        <h3>Legal</h3>
-
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-      </div>
-
-    </div>
-
-    <div class="tymly-footer__bottom">
-      <p>
-        &copy; <span id="tymly-year">2026</span> Tymly.
-        All rights reserved.
-      </p>
-
-      <a href="#home" class="tymly-footer__back-to-top">
-        Back to top ↑
-      </a>
-    </div>
-
-  </div>
 </footer>
 
 
-    <!-- =========================
-         JAVASCRIPT
-    ========================== -->
-
-    <script src="script.js"></script>
+<script src="scripts/script.js"></script>
 
 </body>
-
 </html>
